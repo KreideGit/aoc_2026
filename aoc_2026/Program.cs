@@ -3,4 +3,4 @@
 var httpClient = new HttpClient();
 httpClient.DefaultRequestHeaders.Add("Cookie", $"session={Environment.GetEnvironmentVariable("AOC_SESSION")}");
 
-await Dec1.Solve(httpClient);
+await Dec2.Solve(httpClient);
