@@ -4,40 +4,22 @@ public static class Dec4
 {
     public static int CalculcateInstructions(string input)
     {
-        if (input.Count(c => c == '?') == input.Length)
-        {
-            return 1;
-        }
-        
         for (int j = 1; j <= input.Length; j++)
         {
             var str = input.Substring(0, j).ToCharArray();
+            bool match = true;
             for (int k = 0; k < input.Length; k++)
             {
                 var index = k % str.Length;
                 if (str[index] == '?')
                 {
                     str[index] = input[k];
-                }
-            }
+                }   
                 
-            for (int k = 0; k < input.Length; k++)
-            {
-                var index = k % str.Length;
-                if (str[index] == '?')
-                {
-                    str[index] = str.First(c => c != '?');
-                }
-            }
-
-            bool match = true;
-            for (int k = 0; k < input.Length; k++)
-            {
-                int index = k % str.Length;
-                if (str[index] != input[k]
-                    && input[k] != '?')
+                if (input[k] != '?' && str[index] != input[k])
                 {
                     match = false;
+                    break;
                 }
             }
 
