@@ -105,7 +105,8 @@ public static class Dec5
         HashSet<(int, int)> seenValues,
         string[] startingInstructions,
         string[] instructions,
-        int depth)
+        int depth
+    )
     {
         foreach (var i in startingInstructions)
         {
@@ -129,17 +130,17 @@ public static class Dec5
         var startingInstructions = instructions.Where(IsValidStartingInstruction).ToArray();
 
         {
-           HashSet<(int, int)> seenNumbers = [];
-           
-           EvaluateCombinations(
-               seenNumbers, 
-               startingInstructions, 
-               instructions, 
-               3
+            HashSet<(int, int)> seenNumbers = [];
+
+            EvaluateCombinations(
+                seenNumbers, 
+                startingInstructions, 
+                instructions, 
+                3
             );
-           
-           var sum = seenNumbers.Select(v => v.Item1).Distinct().Sum();
-           Console.WriteLine(sum);
+
+            var sum = seenNumbers.Select(v => v.Item1).Distinct().Sum();
+            Console.WriteLine(sum);
         }
         
         {
