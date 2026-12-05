@@ -64,20 +64,6 @@ public static class Dec5
            && !instruction.Contains('/')
            && !instruction.Contains('*');
     }
-    
-    public static int Evaluate(Stack<string> instructions)
-    {
-        int value = 0;
-        foreach(var i in instructions.Reverse())
-        {
-            var newValue = GetDisplayValue(value, i);
-            if (newValue <= 9999)
-            {
-                value = newValue;
-            }
-        }
-        return value;
-    }
 
     public static void EvaluateCombinations(
         HashSet<(int, int)> seenValues,
