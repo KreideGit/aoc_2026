@@ -67,7 +67,7 @@ public static class Dec5
         }
     }
     
-    static Instruction ParseInstruction(string instruction)
+    public static Instruction ParseInstruction(string instruction)
     {
         instruction = instruction.Replace("[", "");
         instruction = instruction.Replace("]", "");
