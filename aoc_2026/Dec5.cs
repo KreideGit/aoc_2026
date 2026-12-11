@@ -41,7 +41,7 @@ public static class Dec5
         }
     }
 
-    public static async Task Solve(HttpClient httpClient)
+    public static async Task SolveAsync(HttpClient httpClient)
     {
         var instructions = (await httpClient
             .GetStringAsync("https://adventofcode.com/2026/day/5/input"))

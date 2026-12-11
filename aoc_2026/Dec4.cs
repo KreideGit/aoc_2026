@@ -32,7 +32,7 @@ public static class Dec4
         throw new ArgumentException("Input is not a valid input.");
     }
     
-    public static async Task Solve(HttpClient httpClient)
+    public static async Task SolveAsync(HttpClient httpClient)
     {
        var input = (await httpClient
             .GetStringAsync("https://adventofcode.com/2026/day/4/input"))

@@ -2,7 +2,7 @@ namespace aoc_2026;
 
 public static class Dec3
 {
-    public static async Task Solve(HttpClient httpClient)
+    public static async Task SolveAsync(HttpClient httpClient)
     {
         var input = (await httpClient
             .GetStringAsync("https://adventofcode.com/2026/day/3/input"))

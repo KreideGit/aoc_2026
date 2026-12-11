@@ -52,7 +52,7 @@ public static class Dec8
         return password;
     }
     
-    public static async Task Solve(HttpClient httpClient)
+    public static async Task SolveAsync(HttpClient httpClient)
     {
        var input = (await httpClient
             .GetStringAsync("https://adventofcode.com/2026/day/8/input"))

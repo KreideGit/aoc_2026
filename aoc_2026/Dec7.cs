@@ -169,7 +169,7 @@ public static class Dec7
             }
         }
 
-        var x = left.Svd().Solve(right);
+        var x = left.Svd().SolveAsync(right);
         
         var t = indices[target];
         return new Vector2(
@@ -178,7 +178,7 @@ public static class Dec7
         );
     }
     
-    public static async Task Solve(HttpClient httpClient)
+    public static async Task SolveAsync(HttpClient httpClient)
     {
         var lines = (await httpClient
             .GetStringAsync("https://adventofcode.com/2026/day/7/input"))
